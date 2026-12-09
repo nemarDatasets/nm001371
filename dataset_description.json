@@ -1,0 +1,26 @@
+{
+  "Name": "michail89/predictive-coding-EEG-mixed-linear-models: Late Event Related Potentials as prediction error signals that determine the updating of prior information with sensory evidence. EXP1 raw EEG data",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Ntikas, Michail"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.23123736",
+      "URL": "https://zenodo.org/records/23123736"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.31234/osf.io/tfxh8_v1",
+    "https://zenodo.org/records/23123736",
+    "https://doi.org/10.5281/zenodo.23123735",
+    "https://doi.org/10.5281/zenodo.23124591"
+  ],
+  "EthicsApprovals": [
+    "The experiment was conducted in accordance with the declaration of Helsinki and received approval from the ethics committee of the University of Aberdeen."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

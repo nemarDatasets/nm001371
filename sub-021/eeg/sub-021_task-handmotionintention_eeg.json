@@ -1,0 +1,19 @@
+{
+  "TaskName": "Hand motion observation after stated action intention",
+  "Manufacturer": "Biosemi",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 512.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 3815.998046875,
+  "RecordingType": "continuous",
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "n/a",
+  "EEGChannelCount": 72,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 1,
+  "TaskDescription": "Participants observed hand motions towards and away from objects after hearing actors state the intention to 'take' or 'leave' those objects; the hands disappeared mid-motion and participants reported their perceived last locations on a touch screen (preregistered EEG/ERP experiments, OSF preprint tfxh8 abstract, 10.31234/osf.io/tfxh8)."
+}
