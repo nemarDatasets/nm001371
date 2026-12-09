@@ -1,0 +1,83 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Ntikas, Michail": {
+      "orcid": "0000-0001-5689-729X"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.23123736",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.31234/osf.io/tfxh8_v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.5281/zenodo.23123735",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.5281/zenodo.23124591",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001371",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001371",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "michail89/predictive-coding-EEG-mixed-linear-models: Late Event Related Potentials as prediction error signals that determine the updating of prior information with sensory evidence. EXP1 raw EEG data",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "11.50 GB (30 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "Raw EEG recordings from Experiment 1 of a study on late event-related potentials as prediction error signals that determine how prior information is updated with sensory evidence. The dataset contains 28 participants recorded with a Biosemi system at 512 Hz during a hand motion intention task, in BDF format organized as BIDS. It supports predictive-coding analyses, including mixed linear models of ERP amplitudes.",
+  "methods_description": "EEG was recorded with a Biosemi system at a 512 Hz sampling rate from 28 participants performing a hand motion intention task. Files are unmodified BDF recordings, with only header date, patient and recording fields anonymised. The experiment was approved by the University of Aberdeen ethics committee.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "predictive coding"
+    },
+    {
+      "term": "event-related potentials"
+    },
+    {
+      "term": "prediction error"
+    },
+    {
+      "term": "prior information"
+    },
+    {
+      "term": "motion intention"
+    }
+  ],
+  "source_hash": "ac372f124cfbeaa0ef43c10b9eec5324e76ea0d9ff2e1072d6093ca0c0122416"
+}
