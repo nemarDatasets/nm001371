@@ -1,64 +1,16 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "michail89/predictive-coding-EEG-mixed-linear-models: Late Event Related Potentials as prediction error signals that determine the updating of prior information with sensory evidence. EXP1 raw EEG data",
+  "description": "Raw BioSemi BDF scalp EEG recordings from Experiment 1 of a preregistered predictive-coding study. The study examined how spoken action intentions (\"I'll take it!\" vs. \"I'll leave it!\") and observed hand kinematics update prior expectations, and whether late event-related potentials act as prediction error signals. The dataset includes 28 participants recorded at 512 Hz with 64 scalp channels plus external and auxiliary channels.",
+  "methods_description": "EEG was recorded at 512 Hz with a BioSemi ActiveTwo system (64 scalp channels, 8 external EXG channels, and a Status trigger channel; 4 participants also have 7 auxiliary sensor channels). Recordings were not resampled or filtered. BDF headers were scrubbed for de-identification, and Status trigger transitions were extracted to events.tsv. Of 37 recruited participants, 9 were excluded under preregistered EEG quality and behavioral criteria, leaving 28.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Ntikas, Michail": {
       "orcid": "0000-0001-5689-729X"
     }
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.5281/zenodo.23123736",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "10.31234/osf.io/tfxh8_v1",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.5281/zenodo.23123735",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "10.5281/zenodo.23124591",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001371",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001371",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "michail89/predictive-coding-EEG-mixed-linear-models: Late Event Related Potentials as prediction error signals that determine the updating of prior information with sensory evidence. EXP1 raw EEG data",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "resource_type_specific": "EEG Dataset",
-  "sizes": [
-    "11.50 GB (30 files)"
-  ],
-  "formats": [
-    ".bdf",
-    ".html",
-    ".json",
-    ".md",
-    ".tsv",
-    ".yml"
-  ],
-  "description": "Raw EEG recordings from Experiment 1 of a study on late event-related potentials as prediction error signals that determine how prior information is updated with sensory evidence. The dataset contains 28 participants recorded with a Biosemi system at 512 Hz during a hand motion intention task, in BDF format organized as BIDS. It supports predictive-coding analyses, including mixed linear models of ERP amplitudes.",
-  "methods_description": "EEG was recorded with a Biosemi system at a 512 Hz sampling rate from 28 participants performing a hand motion intention task. Files are unmodified BDF recordings, with only header date, patient and recording fields anonymised. The experiment was approved by the University of Aberdeen ethics committee.",
   "keywords": [
     {
       "term": "EEG"
@@ -73,11 +25,49 @@
       "term": "prediction error"
     },
     {
-      "term": "prior information"
+      "term": "action intention"
     },
     {
-      "term": "motion intention"
+      "term": "BioSemi"
     }
   ],
-  "source_hash": "ac372f124cfbeaa0ef43c10b9eec5324e76ea0d9ff2e1072d6093ca0c0122416"
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.23123736",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.31234/osf.io/tfxh8_v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001371",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001371",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "11.50 GB (30 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "source_hash": "b10108e153b42d9df38b2322ddff335a50da1bfb944f86f8a3687cf81d17e105"
 }
