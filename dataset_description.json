@@ -20,6 +20,6 @@
   "EthicsApprovals": [
     "The experiment was conducted in accordance with the declaration of Helsinki and received approval from the ethics committee of the University of Aberdeen."
   ],
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "HowToAcknowledge": "Please cite the upstream Experiment 1 data release (Ntikas, 2026, Zenodo, https://doi.org/10.5281/zenodo.23123736) and the companion preprint (Ntikas et al., PsyArXiv, https://doi.org/10.31234/osf.io/tfxh8_v1)."
 }

@@ -1,3 +1,6 @@
+1.0.3 2026-12-11
+  - Corrected the fourth 80-channel recording identifier in README to match the four 80-channel BioSemi recordings in the committed tree.
+
 1.0.2 2026-12-11
   - Pinned SourceDatasets Version (2026-10-03) on Zenodo record 23123736 and removed unpinned concept/Experiment-2 DOIs from ReferencesAndLinks.
   - Typed auxiliary BioSemi channels (GSR1/2, Erg1/2, Resp, Plet, Temp) as MISC in the four 80-channel recordings so sidecar channel counts match channels.tsv 1:1.
