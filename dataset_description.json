@@ -9,18 +9,17 @@
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.23123736",
-      "URL": "https://zenodo.org/records/23123736"
+      "URL": "https://zenodo.org/records/23123736",
+      "Version": "2026-10-03"
     }
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.31234/osf.io/tfxh8_v1",
-    "https://zenodo.org/records/23123736",
-    "https://doi.org/10.5281/zenodo.23123735",
-    "https://doi.org/10.5281/zenodo.23124591"
+    "https://zenodo.org/records/23123736"
   ],
   "EthicsApprovals": [
     "The experiment was conducted in accordance with the declaration of Helsinki and received approval from the ethics committee of the University of Aberdeen."
   ],
-  "Version": "1.0.1",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.2",
+  "HowToAcknowledge": "Please cite the upstream Experiment 1 data release (Ntikas, 2026, Zenodo, https://doi.org/10.5281/zenodo.23123736) and the companion preprint (Ntikas et al., PsyArXiv, https://doi.org/10.31234/osf.io/tfxh8_v1)."
 }

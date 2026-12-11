@@ -2,37 +2,22 @@
 
 ## What this dataset is
 
-BIDS (raw) EEG dataset: michail89/predictive-coding-EEG-mixed-linear-models: Late Event Related Potentials as prediction error signals that determine the updating of prior information with sensory evidence. EXP1 raw EEG data. This deposit contains 28 participant(s); 28 EEG recording(s); task(s): handmotionintention. Source record: https://zenodo.org/records/23123736.
-raw EEG data for experiment 1
+Raw BioSemi BDF scalp EEG BIDS dataset (`DatasetType: "raw"`) containing all 28 Experiment 1 recordings (`30.16 h` total measured from BDF headers) from a preregistered predictive-coding study on how spoken action intentions (`"I'll take it!"` vs. `"I'll leave it!"`) and observed hand kinematics update prior expectations (`task-handmotionintention`).
 
-This BIDS dataset contains 28 recordings (28 BDF) from 28 subject labels, 30.2 h of data in total (measured from the file headers).
+## Source and upstream citation
 
+- Upstream dataset title: `michail89/predictive-coding-EEG-mixed-linear-models: Late Event Related Potentials as prediction error signals that determine the updating of prior information with sensory evidence. EXP1 raw EEG data`
+- Pinned source release: Ntikas, Michail (2026). Zenodo, record `23123736` (published `2026-10-03`), https://doi.org/10.5281/zenodo.23123736 (`https://zenodo.org/records/23123736`).
+- Registered licence: `CC-BY-4.0` (Creative Commons Attribution 4.0 International; covers the BDF recordings and `derivatives/neuralreport/`).
+- Companion publication: Ntikas, M., et al. *Late Event Related Potentials as prediction error signals that determine the updating of prior information with sensory evidence*. PsyArXiv preprint, https://doi.org/10.31234/osf.io/tfxh8_v1
 
-## Citation and contact
+## Participants, recordings, and hardware
 
-Ntikas, Michail. "michail89/predictive-coding-EEG-mixed-linear-models: Late Event Related Potentials as prediction error signals that determine the updating of prior information with sensory evidence. EXP1 raw EEG data". https://zenodo.org/records/23123736. This deposit is a signal-identical BIDS conversion of that release.
+- Participants: 28 (`sub-001` to `sub-043`, preserving the 28 upstream participant file identifiers `P001.bdf`-`P043.bdf`). As documented in Experiment 1 Methods (`10.31234/osf.io/tfxh8_v1`), 37 participants took part in Experiment 1 and 9 were excluded under preregistered EEG quality / behavioral criteria, leaving the final published Experiment 1 sample of 28 participants. `participants.tsv` lists subject labels only.
+- Acquisition hardware and channels: Recorded at `512 Hz` with a **BioSemi ActiveTwo** system (hardware CIC anti-aliasing response `104 Hz` recorded in BDF headers). Twenty-four BDF files contain 73 channels (`64` scalp EEG + `8` external `EXG1`-`EXG8` channels typed as `EEG` + `1` `Status` `TRIG` channel), and 4 BDF files (`sub-001`, `sub-003`, `sub-005`, `sub-014`) additionally retain 7 auxiliary BioSemi sensor channels (`GSR1`, `GSR2`, `Erg1`, `Erg2`, `Resp`, `Plet`, `Temp`, typed as `MISC`, 80 channels total).
+- Conversion and anonymisation: All 28 upstream `.bdf` files in Zenodo record `23123736` were included without resampling, filtering, or channel deletion; only the BDF header date (`01.01.85`), patient, and recording text fields were scrubbed for de-identification, and `Status` trigger transitions were extracted to `events.tsv`. (Experiment 2 is archived separately upstream and is not part of this Experiment 1 deposit.)
 
-## Source
-Upstream record: michail89/predictive-coding-EEG-mixed-linear-models: Late Event Related Potentials as prediction error signals that determine the updating of prior information with sensory evidence. EXP1 raw EEG data, https://doi.org/10.5281/zenodo.23123736 (CC-BY-4.0), retrieved 2026-12-09.
-Associated publication: https://doi.org/10.31234/osf.io/tfxh8_v1
+## Ethics
 
-## What was converted
-- Every EEG/physiological recording in BDF format found in the upstream record, one BIDS recording per upstream file. Subject, session, task, run and acquisition labels come from a mapping of the upstream recording files written by reading the upstream record, its documentation files and its publication (the basis of each file's labels is quoted in the mapping, which is not part of this deposit).
-- EDF/BDF files are copied unmodified (no filtering, resampling or channel removal); only the header date, patient and recording fields were anonymised.
-- The file names of this upstream record do not carry subject or task labels. Subject, session, task, run and acquisition labels were assigned file by file by reading the upstream record, its documentation files and its publication; 28 subject labels result.
-
-## What was left out
-Everything that is not a raw recording is not part of this deposit. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
-
-## Conversion
-
-Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 512.0 Hz.
-
-## Licence and ethics status (2026-12-09)
-
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: The experiment was conducted in accordance with the declaration of Helsinki and received approval from the ethics committee of the University of Aberdeen.
-
-## At a glance
-
-- 28 participant(s); 28 EEG recording(s); task(s): handmotionintention; device (sidecar): Biosemi; sampling 512.0 Hz (conversion is signal-identical; details in Conversion above).
+`EthicsApprovals` quotes the companion manuscript (`10.31234/osf.io/tfxh8_v1`, Section 1.1.1) verbatim:
+"The experiment was conducted in accordance with the declaration of Helsinki and received approval from the ethics committee of the University of Aberdeen."
