@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "michail89/predictive-coding-EEG-mixed-linear-models: Late Event Related Potentials as prediction error signals that determine the updating of prior information with sensory evidence. EXP1 raw EEG data",
-  "description": "Raw BioSemi BDF scalp EEG recordings from Experiment 1 of a preregistered predictive-coding study. The study examined how spoken action intentions (\"I'll take it!\" vs. \"I'll leave it!\") and observed hand kinematics update prior expectations, and whether late event-related potentials act as prediction error signals. The dataset includes 28 participants recorded at 512 Hz with 64 scalp channels plus external and auxiliary channels.",
-  "methods_description": "EEG was recorded at 512 Hz with a BioSemi ActiveTwo system (64 scalp channels, 8 external EXG channels, and a Status trigger channel; 4 participants also have 7 auxiliary sensor channels). Recordings were not resampled or filtered. BDF headers were scrubbed for de-identification, and Status trigger transitions were extracted to events.tsv. Of 37 recruited participants, 9 were excluded under preregistered EEG quality and behavioral criteria, leaving 28.",
+  "description": "Raw 64-channel BioSemi ActiveTwo scalp EEG recordings from 28 participants in Experiment 1 of a preregistered predictive-coding study. The study examines how spoken action intentions (\"I'll take it!\" vs. \"I'll leave it!\") and observed hand kinematics update prior expectations, as indexed by late event-related potentials treated as prediction error signals. The data are organized in BIDS format with trigger events extracted from the Status channel.",
+  "methods_description": "EEG was recorded at 512 Hz with a BioSemi ActiveTwo system: 64 scalp channels, 8 external EXG channels and a Status trigger channel. Four recordings also include 7 auxiliary sensor channels. Of 37 participants recruited, 9 were excluded under preregistered EEG quality and behavioral criteria, leaving 28. BDF files were converted to BIDS without resampling, filtering or channel removal, and header fields were scrubbed for de-identification.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -69,5 +69,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "b10108e153b42d9df38b2322ddff335a50da1bfb944f86f8a3687cf81d17e105"
+  "source_hash": "30bc631a4b49af236f9189c7a1192fb1a281936085e0c2f3e46f9ebadce6911e"
 }
