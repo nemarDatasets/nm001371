@@ -1,7 +1,7 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-09T13:22:49+00:00",
-  "dataset_id": "bids",
+  "generated_at": "2026-12-16T13:30:07+00:00",
+  "dataset_id": "nm001371",
   "dataset_title": "michail89/predictive-coding-EEG-mixed-linear-models: Late Event Related Potentials as prediction error signals that determine the updating of prior information with sensory evidence. EXP1 raw EEG data",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
@@ -206,7 +206,7 @@
       "study": "NemarBidsEeg",
       "task": "Other",
       "device": "EEG",
-      "report": "nemarbidseeg/nemarbidseeg_light_20261209T132128Z_validation.html",
+      "report": "nemarbidseeg/nemarbidseeg_light_20261216T133000Z_validation.html",
       "snapshot_key": "nemarbidseeg_light",
       "figures": {},
       "primary": null,
@@ -224,30 +224,30 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "4fa1ab983b95f12d",
+      "cache_root": "cfde28ca3c53348f",
       "complete": true
     },
-    "generated_at": "2026-12-09T13:21:28+00:00",
-    "invocation_id": "f3c6ac3e53ee45fb9c5f73bcef756f7d",
+    "generated_at": "2026-12-16T13:30:00+00:00",
+    "invocation_id": "9461f1eca74e4dd39080c6038812e7db",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.00023446977138519287,
-        "overview": 0.0007257461547851562,
-        "data_volume": 0.001555323600769043,
-        "study_overview": 11.820777371525764,
-        "sensor3d": 0.000280037522315979,
-        "events": 0.00886555016040802,
-        "evoked": 6.541609764099121e-06,
-        "decoding": 2.592802047729492e-06,
-        "drop_grid": 4.708766937255859e-06,
-        "encoding": 4.5746564865112305e-06,
-        "connectivity": 5.289912223815918e-06,
-        "config": 0.2801077514886856,
-        "runtime": 0.00021116435527801514
+        "verdict": 0.0002517402172088623,
+        "overview": 0.0007490217685699463,
+        "data_volume": 0.0017672181129455566,
+        "study_overview": 0.37977276742458344,
+        "sensor3d": 0.0001291036605834961,
+        "events": 0.005133956670761108,
+        "evoked": 3.2633543014526367e-06,
+        "decoding": 1.773238182067871e-06,
+        "drop_grid": 1.817941665649414e-06,
+        "encoding": 1.8030405044555664e-06,
+        "connectivity": 1.2069940567016602e-06,
+        "config": 0.005101710557937622,
+        "runtime": 0.00011608004570007324
       },
       "slurm_jobs": {},
       "slurm_queue": {},
@@ -255,7 +255,7 @@
       "extractor_prepare": {},
       "cluster": "auto",
       "mode": "cached",
-      "recorded_at": "2026-12-09T13:21:28+00:00",
+      "recorded_at": "2026-12-16T13:30:00+00:00",
       "context": {
         "study": "NemarBidsEeg",
         "task": null,
@@ -263,18 +263,19 @@
         "cluster": "auto",
         "analysis": "cdae9faa331f4af15da0ff50b943343f9f7714ae841aa309137813245dd8c59c"
       },
-      "total_s": 80.03592604398727,
-      "accounted_s": 72.75958801805973,
-      "overhead_s": 7.276338025927544,
+      "total_s": 1.7984675168991089,
+      "accounted_s": 0.7070832848548889,
+      "overhead_s": 1.09138423204422,
       "phases": {
-        "events loading (Study.run)": 4.849065080285072,
-        "events url map": 0.02660106122493744,
-        "figures build": 0.0028959661722183228,
-        "verdict": 0.00039646029472351074,
-        "report + figures": 67.88062945008278
+        "events loading (Study.run)": 0.2401423156261444,
+        "events url map": 0.011059418320655823,
+        "figures build": 0.0018568485975265503,
+        "verdict": 0.0002830624580383301,
+        "report + figures": 0.4537416398525238
       },
       "steps": {}
-    }
+    },
+    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261216T133000Z_validation.single.html"
   },
   "failures": []
 }

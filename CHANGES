@@ -1,3 +1,6 @@
+1.0.4 2026-12-16
+  - Regenerated real derivatives/neuralreport/ via neural_report_qc.
+
 1.0.3 2026-12-11
   - Corrected the fourth 80-channel recording identifier in README to match the four 80-channel BioSemi recordings in the committed tree.
 
