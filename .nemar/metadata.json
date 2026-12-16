@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "michail89/predictive-coding-EEG-mixed-linear-models: Late Event Related Potentials as prediction error signals that determine the updating of prior information with sensory evidence. EXP1 raw EEG data",
-  "description": "Raw 64-channel BioSemi ActiveTwo scalp EEG recordings from 28 participants in Experiment 1 of a preregistered predictive-coding study. The task examined how spoken action intentions (\"I'll take it!\" vs. \"I'll leave it!\") and observed hand kinematics update prior expectations, with a focus on late event-related potentials as prediction error signals. The data are organized in BIDS format with trigger events extracted to events.tsv.",
-  "methods_description": "EEG was recorded at 512 Hz with a BioSemi ActiveTwo system (64 scalp channels plus 8 external EXG channels and a Status trigger channel; four recordings also include auxiliary sensor channels). Original BDF files were retained without resampling or filtering, with header fields scrubbed for de-identification and Status trigger transitions converted to events.tsv. Twenty-eight of 37 participants were retained after preregistered EEG quality and behavioral exclusion criteria.",
+  "description": "Raw BioSemi ActiveTwo scalp EEG recordings from Experiment 1 of a preregistered predictive-coding study. The study examines how spoken action intentions (\"I'll take it!\" vs. \"I'll leave it!\") and observed hand kinematics update prior expectations, and whether late event-related potentials act as prediction error signals. The dataset includes 28 participants recorded at 512 Hz with 64 scalp channels plus external and auxiliary sensors, and trigger events extracted to BIDS events files.",
+  "methods_description": "EEG was recorded at 512 Hz with a BioSemi ActiveTwo system: 64 scalp channels, 8 external EXG channels and a Status trigger channel. Four participants also have 7 auxiliary sensor channels. Of 37 participants, 9 were excluded under preregistered EEG quality and behavioral criteria, leaving 28. BDF files were included without resampling or filtering, header fields were scrubbed for de-identification, and trigger transitions were extracted to events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -69,5 +69,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "4bf1cad58af17a61d48545fe223c73d2b7c815405b540bf8207b412cddec426d"
+  "source_hash": "e4ee910fc142264bda5a00221efa57ff8e77e91e570985da5e2706fd09f103c3"
 }
